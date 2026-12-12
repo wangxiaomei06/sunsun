@@ -1,0 +1,18 @@
+<Slide style={{padding:'60px',background:'#FFFFFF'}}>
+  <Text style={{fontSize:'30px',fontWeight:700,color:'#1A1A1A',marginBottom:'8px'}}>核心算法：图像拼接与目标检测</Text>
+  <Box style={{height:'2px',background:'#FF7500',marginBottom:'28px'}} />
+  <Box style={{display:'flex',gap:'28px'}}>
+    <Box style={{flex:1,padding:'20px',background:'#F0F4F8',borderRadius:'6px'}}>
+      <Text style={{fontSize:'18px',fontWeight:700,color:'#1A4A7A',marginBottom:'12px'}}>图像拼接</Text>
+      <Text style={{fontSize:'14px',color:'#444',lineHeight:1.6}}>· 线阵相机帧序列按时间戳首尾相接（step=0）<br/>· 统一高度归一化（5490 行，居中裁切/补黑）<br/>· 可选剔除 &gt;200px 近白空白帧<br/>· VM MVDAlgorithmSDK 主引擎，Qt QImage 兜底<br/>· 实测两引擎输出逐像素一致（MAE=0）</Text>
+    </Box>
+    <Box style={{flex:1,padding:'20px',background:'#FFF4EA',borderRadius:'6px'}}>
+      <Text style={{fontSize:'18px',fontWeight:700,color:'#B85C00',marginBottom:'12px'}}>目标检测</Text>
+      <Text style={{fontSize:'14px',color:'#444',lineHeight:1.6}}>· VM 方案 001.sol 完整流程执行<br/>· SDK 模式送图（中文路径兼容）<br/>· 采集 DL目标检测模块预测框：类别/置信度/中心点/宽高/角度<br/>· 阈值 MinScore=0.3，MaxObjNum=1000<br/>· 当前模型类别：碎片(label 0)、异物(label 5)</Text>
+    </Box>
+  </Box>
+  <Box style={{marginTop:'24px',padding:'18px 24px',background:'#E8F5E9',borderRadius:'6px'}}>
+    <Text style={{fontSize:'15px',color:'#2E7D32',lineHeight:1.6}}>拼接输出示例：2976 × 21960 灰度整片（4 帧），检测结果经优先级合并后写入 res 目录。</Text>
+  </Box>
+  <Text style={{position:'absolute',bottom:'50px',left:'60px',fontSize:'14px',color:'#999'}}>技术报告 · 光伏串焊外观检测</Text>
+</Slide>

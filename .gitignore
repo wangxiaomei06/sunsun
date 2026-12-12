@@ -1,0 +1,32 @@
+# IDE / 编辑器用户配置（机器相关）
+.qtcreator/
+code/.qtcreator/
+*.user
+*.user.*
+*.suo
+*.sln.docstates
+.vs/
+.idea/
+
+# 构建中间产物
+code/build/
+**/build-*/
+**/debug/
+**/release/
+*.obj
+*.pdb
+*.ilk
+*.tlog
+
+# 运行时日志与临时文件
+*.log
+*.tmp
+*.bak
+*.old
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Python 缓存
+__pycache__/
+*.pyc

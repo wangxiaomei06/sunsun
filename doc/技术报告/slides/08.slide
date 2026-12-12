@@ -1,0 +1,16 @@
+<Slide style={{padding:'60px',background:'#FFFFFF'}}>
+  <Text style={{fontSize:'30px',fontWeight:700,color:'#1A1A1A',marginBottom:'8px'}}>实现边界与成果物</Text>
+  <Box style={{height:'2px',background:'#FF7500',marginBottom:'28px'}} />
+  <Box style={{display:'flex',gap:'28px'}}>
+    <Box style={{flex:1}}>
+      <Text style={{fontSize:'17px',fontWeight:700,color:'#C62828',marginBottom:'10px'}}>暂未实现 / 需现场条件</Text>
+      <Text style={{fontSize:'14px',color:'#444',lineHeight:1.6}}>· 当前提供的 DL 模型仅覆盖"碎片/异物"2 类；赛题要求的"焊带缺失/焊带滑移/焊带偏移"需用 VM VisionTrain 补训模型后载入。<br/>· 在线相机采集需现场相机硬件与 VM 图像源设备接入；当前以本地图像离线模式完整验证流程。<br/>· 2 小时连续运行稳定性需现场环境长测；程序已做资源显式释放与异常兜底。</Text>
+    </Box>
+    <Box style={{flex:1}}>
+      <Text style={{fontSize:'17px',fontWeight:700,color:'#2E7D32',marginBottom:'10px'}}>成果物目录</Text>
+      <Text style={{fontSize:'14px',color:'#333',lineHeight:1.7,fontFamily:'Consolas',background:'#F5F5F5',padding:'14px',borderRadius:'4px'}}>bin/　　软件进程 + 001.sol + 配置<br/>code/　 源代码工程（含关键注释）<br/>doc/　　技术报告 PPT<br/>res/　　运行结果（OK / NG/类别）<br/>extra/　第三方依赖库（Qt 运行库）</Text>
+      <Text style={{fontSize:'14px',color:'#555',lineHeight:1.6,marginTop:'12px'}}>压缩包命名：团队名-赛题名-日期-版本号（zip/rar）。</Text>
+    </Box>
+  </Box>
+  <Text style={{position:'absolute',bottom:'50px',left:'60px',fontSize:'14px',color:'#999'}}>技术报告 · 光伏串焊外观检测</Text>
+</Slide>

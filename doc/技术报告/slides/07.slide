@@ -1,0 +1,23 @@
+<Slide style={{padding:'60px',background:'#FFFFFF'}}>
+  <Text style={{fontSize:'30px',fontWeight:700,color:'#1A1A1A',marginBottom:'8px'}}>自测结果</Text>
+  <Box style={{height:'2px',background:'#FF7500',marginBottom:'28px'}} />
+  <Box style={{display:'flex',flexDirection:'column',gap:'14px'}}>
+    <Box style={{padding:'16px 22px',background:'#F0F4F8',borderRadius:'6px'}}>
+      <Text style={{fontSize:'16px',fontWeight:700,color:'#1A4A7A'}}>① 拼接验证</Text>
+      <Text style={{fontSize:'14px',color:'#444',lineHeight:1.5}}>4 张线阵帧（2976×5490/5950）→ 2976×21960 灰度整片，65.4 MB；VM SDK 与 Qt 双引擎逐像素一致。</Text>
+    </Box>
+    <Box style={{padding:'16px 22px',background:'#FFF4EA',borderRadius:'6px'}}>
+      <Text style={{fontSize:'16px',fontWeight:700,color:'#B85C00'}}>② 检测验证（示例图片）</Text>
+      <Text style={{fontSize:'14px',color:'#444',lineHeight:1.5}}>用户提供的 4 张示例帧（185×2、186×2）拼接后执行：判定 OK（该组样本未见模型可检缺陷）。</Text>
+    </Box>
+    <Box style={{padding:'16px 22px',background:'#E8F5E9',borderRadius:'6px'}}>
+      <Text style={{fontSize:'16px',fontWeight:700,color:'#2E7D32'}}>③ NG 路径验证</Text>
+      <Text style={{fontSize:'14px',color:'#444',lineHeight:1.5}}>含缺陷整片检出 5 框（碎片×1、异物×4，置信度 0.74~0.97），正确写入 res/NG/破片/ 与 res/NG/异物/。</Text>
+    </Box>
+    <Box style={{padding:'16px 22px',background:'#F5F5F5',borderRadius:'6px'}}>
+      <Text style={{fontSize:'16px',fontWeight:700,color:'#1A1A1A'}}>④ 构建与画面</Text>
+      <Text style={{fontSize:'14px',color:'#444',lineHeight:1.5}}>Qt 6.9.3 MSVC2022 64bit Release 编译通过；主界面/历史/配置/登录/关于/生产走势各页截图留档，UI 与设计稿一致。</Text>
+    </Box>
+  </Box>
+  <Text style={{position:'absolute',bottom:'50px',left:'60px',fontSize:'14px',color:'#999'}}>技术报告 · 光伏串焊外观检测</Text>
+</Slide>

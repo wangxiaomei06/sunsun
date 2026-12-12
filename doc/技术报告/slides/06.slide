@@ -1,0 +1,17 @@
+<Slide style={{padding:'60px',background:'#FFFFFF'}}>
+  <Text style={{fontSize:'30px',fontWeight:700,color:'#1A1A1A',marginBottom:'8px'}}>功能实现与运行方式</Text>
+  <Box style={{height:'2px',background:'#FF7500',marginBottom:'28px'}} />
+  <Box style={{display:'flex',gap:'28px'}}>
+    <Box style={{flex:1}}>
+      <Text style={{fontSize:'17px',fontWeight:700,color:'#FF7500',marginBottom:'10px'}}>检测功能</Text>
+      <Text style={{fontSize:'14px',color:'#444',lineHeight:1.6}}>· 图像配置：本地图像导入/目录导入/拖拽<br/>· 方案参数配置：系统配置→方案（路径、模型、阈值）<br/>· 手动触发：主界面"开始检测"<br/>· 通讯触发：TCP Server/Client，指令 TRIG，回包结果<br/>· 缺陷位置与缺陷小图：列表 + 三格缩略图联动<br/>· 历史查询：时间/缺陷筛选 + 记录表 + 详情<br/>· 生产走势：产量/良率双 Y 轴曲线</Text>
+    </Box>
+    <Box style={{flex:1}}>
+      <Text style={{fontSize:'17px',fontWeight:700,color:'#FF7500',marginBottom:'10px'}}>运行与自测命令</Text>
+      <Text style={{fontSize:'13px',color:'#333',lineHeight:1.7,fontFamily:'Consolas',background:'#F5F5F5',padding:'12px',borderRadius:'4px'}}>sunSun.exe</Text>
+      <Text style={{fontSize:'13px',color:'#333',lineHeight:1.7,fontFamily:'Consolas',background:'#F5F5F5',padding:'12px',borderRadius:'4px',marginTop:'8px'}}>sunSun.exe --images=samples --detect</Text>
+      <Text style={{fontSize:'14px',color:'#555',lineHeight:1.6,marginTop:'12px'}}>绿色免安装：exe 同目录读取 SunSun.ini 配置；extra/ 存放 Qt 运行库；方案 001.sol 置于 bin/。</Text>
+    </Box>
+  </Box>
+  <Text style={{position:'absolute',bottom:'50px',left:'60px',fontSize:'14px',color:'#999'}}>技术报告 · 光伏串焊外观检测</Text>
+</Slide>

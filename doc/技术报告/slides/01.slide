@@ -1,0 +1,12 @@
+<Slide style={{padding:'60px',background:'#14161A'}}>
+  <Box style={{display:'flex',flexDirection:'column',justifyContent:'center',height:'600px'}}>
+    <Box style={{height:'8px',width:'120px',background:'#FF7500',marginBottom:'36px'}} />
+    <Text style={{fontSize:'46px',fontWeight:700,color:'#FFFFFF',lineHeight:1.2,marginBottom:'20px'}}>光伏电池片组件串焊外观检测系统</Text>
+    <Text style={{fontSize:'22px',color:'#FF7500',marginBottom:'48px'}}>第五届"启智杯"机器智能大赛 · 智能系统开发赛道</Text>
+    <Box style={{display:'flex',gap:'40px'}}>
+      <Text style={{fontSize:'16px',color:'#B5BCC8'}}>技术方案：Qt 6.9.3 + MSVC2022 Release + VisionMaster 4.4 SDK</Text>
+    </Box>
+    <Text style={{fontSize:'16px',color:'#8E96A3',marginTop:'24px'}}>团队：启智杯队　　版本：V1.0　　日期：2026-11-16</Text>
+  </Box>
+  <Text style={{position:'absolute',bottom:'50px',left:'60px',fontSize:'14px',color:'#666E7A'}}>技术报告 · 光伏串焊外观检测</Text>
+</Slide>

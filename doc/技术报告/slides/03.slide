@@ -1,0 +1,23 @@
+<Slide style={{padding:'60px',background:'#FFFFFF'}}>
+  <Text style={{fontSize:'30px',fontWeight:700,color:'#1A1A1A',marginBottom:'8px'}}>系统总体架构</Text>
+  <Box style={{height:'2px',background:'#FF7500',marginBottom:'32px'}} />
+  <Box style={{display:'flex',flexDirection:'column',gap:'16px'}}>
+    <Box style={{padding:'18px 24px',background:'#F0F4F8',borderRadius:'6px'}}>
+      <Text style={{fontSize:'17px',fontWeight:700,color:'#1A4A7A'}}>界面层　Qt 6.9.3 Widgets / MSVC2022 64bit / Release</Text>
+      <Text style={{fontSize:'14px',color:'#555',lineHeight:1.5}}>主界面 · 历史查询 · 系统配置（系统/存图/日志/方案/通讯）· 管理员（登录/改密/用户配置）· 生产走势 · 关于</Text>
+    </Box>
+    <Box style={{padding:'18px 24px',background:'#FFF4EA',borderRadius:'6px'}}>
+      <Text style={{fontSize:'17px',fontWeight:700,color:'#B85C00'}}>业务层　DetectionController + CommChannel</Text>
+      <Text style={{fontSize:'14px',color:'#555',lineHeight:1.5}}>图像导入 → 拼接 → 送图执行 → 缺陷采集 → 优先级合并 → OK/NG 判定 → 结果落盘；TCP Server/Client 触发</Text>
+    </Box>
+    <Box style={{padding:'18px 24px',background:'#F0F4F8',borderRadius:'6px'}}>
+      <Text style={{fontSize:'17px',fontWeight:700,color:'#1A4A7A'}}>算法层　VisionMaster 4.4.0</Text>
+      <Text style={{fontSize:'14px',color:'#555',lineHeight:1.5}}>001.sol 流程：图像源 → 图像增强 → 图像滤波 → 图像二值化 → 矩形检测 → DL目标检测</Text>
+    </Box>
+    <Box style={{padding:'18px 24px',background:'#E8F5E9',borderRadius:'6px'}}>
+      <Text style={{fontSize:'17px',fontWeight:700,color:'#2E7D32'}}>数据层　拼接引擎（VM MVDAlgorithmSDK / Qt 双引擎）+ DL 模型</Text>
+      <Text style={{fontSize:'14px',color:'#555',lineHeight:1.5}}>Detect_1_2_..._Nvidia.bin（碎片/异物）；res/OK、res/NG/&lt;缺陷类别&gt;/</Text>
+    </Box>
+  </Box>
+  <Text style={{position:'absolute',bottom:'50px',left:'60px',fontSize:'14px',color:'#999'}}>技术报告 · 光伏串焊外观检测</Text>
+</Slide>
